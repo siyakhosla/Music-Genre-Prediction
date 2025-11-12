@@ -7,11 +7,11 @@ env/
 
 # ML data/models
 data/
-models/
-*.pt
-*.pth
-*.onnx
-*.pkl
+
+
+
+
+
 
 # OS files
 .DS_Store
